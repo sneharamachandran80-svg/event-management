@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAB EVENTS - Home</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <link rel="shortcut icon" href="https://thumbs.dreamstime.com/b/event-management-concept-icons-vector-illustration-event-management-concept-159824360.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <!-- AOS ANIMATION  -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+     <style>
+        #content{
+            position: absolute;
+            top: 35%;
+            left: 10%;
+        }
+        #gallery h1{
+          color: gold;
+        }
+     </style>
+</head>
+<body>
+    <!-- Include this script tag or install `@tailwindplus/elements` via npm: -->
+<!-- <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script> -->
+<div class="relative">
+<nav class="fixed top-0 left-0 right-0 z-10 bg-gray-800/50 backdrop-blur-sm border-b border-white/10">
+  <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+    <div class="relative flex h-16 items-center justify-between">
+      <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
+        <!-- Mobile menu button-->
+        <button type="button" command="--toggle" commandfor="mobile-menu" class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-white/5 hover:text-white focus:outline-2 focus:-outline-offset-1 focus:outline-indigo-500">
+          <span class="absolute -inset-0.5"></span>
+          <span class="sr-only">Open main menu</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 in-aria-expanded:hidden">
+            <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" data-slot="icon" aria-hidden="true" class="size-6 not-in-aria-expanded:hidden">
+            <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+      <div class="flex flex-1 items-center justify-start sm:items-stretch">
+        <a href="index.html" class="absolute top-1/2 left-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-2 rounded-md px-1 py-2 transition hover:bg-white/5">
+          <h1 class="text-[2rem] font-extrabold tracking-tight text-white"><span class="text-pink-500">FAB </span>Events</h1>
+        </a>
+        <div class="hidden sm:ml-auto sm:block">
+          <div class="flex space-x-4">
+            <!-- Current: "bg-gray-950/50 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
+            <a href="#" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Home</a>
+            <a href="./login.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Login</a>
+            <a href="./Register.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Registration</a>
+            <a href="./booking.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Booking</a>
+            <a href="./contact.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Contact</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section class="border-b-4 border-gray-800">
+    <div class="w-full h-screen overflow-hidden bg-black" data-aos="fade-up"
+     data-aos-duration="3000">
+        <img src="https://fmiagency.com/wp-content/uploads/2025/03/Awards-Dinner-London.png" alt="Event image" class="w-full h-full object-cover">
+        <div id="content">
+          <h1 class="text-3xl font-bold text-white sm:text-4xl lg:text-5xl">We Plan. You Celebrate.</h1>
+          <h1 class="text-3xl font-bold text-white sm:text-4xl lg:text-5xl">We Make It Unforgettable!</h1>
+          <p class="mt-5 text-base font-semibold text-slate-200 sm:text-lg">From intimate gatherings to grand celebrations.</p>
+          <p class="text-base text-slate-200 sm:text-lg">We bring your dream events to life with creativity,</p>
+          <p class="text-base text-slate-200 sm:text-lg">passion and perfection.</p>
+          <button class="mt-7 mr-3 rounded-md bg-pink-500 px-5 py-3 font-semibold text-white shadow-lg shadow-pink-500/20 transition hover:bg-pink-400">Explore Events</button>
+          <button class="mt-7 rounded-md border-2 border-slate-300 bg-slate-950/40 px-5 py-3 font-semibold text-white transition hover:border-pink-400 hover:text-pink-300">Our Services</button>
+        </div>
+    </div>
+</section>
+
+<section id="about">
+    <div class="row flex flex-col gap-8 bg-[#050b1d] px-8 py-12 text-white md:flex-row md:items-center md:gap-12 lg:px-16">
+      <div class="col w-full md:w-5/12" data-aos="fade-right" data-aos-easing="linear"
+     data-aos-duration="2500">
+          <h1 class="mb-5 text-sm font-semibold text-pink-500">About Us</h1>
+          <p class="text-4xl font-extrabold leading-tight text-white lg:text-5xl">Creating Moments</p>
+          <p class="mb-6 text-4xl font-extrabold leading-tight text-white lg:text-5xl">That <span class="text-pink-500">Last Forever</span></p>
+          <p class="max-w-md text-sm leading-6 text-slate-300">“FAB Events is a full-service event management company dedicated to creating unique and unforgettable experiences. We handle everything from planning to execution with perfection and passion.”</p>
+          <button class="mt-7 rounded-md bg-pink-500 px-5 py-3 font-semibold text-white shadow-lg shadow-pink-500/20 transition hover:bg-pink-400">Learn more</button>
+            
+      </div>
+        <div class="col relative w-full md:w-7/12" data-aos="fade-left" data-aos-easing="linear"
+     data-aos-duration="2500" >
+          <img src="https://th.bing.com/th/id/R.4393820c60dc5090619c6f63fb010ff8?rik=hNNu9ACsFI2vkQ&riu=http%3a%2f%2fwww.eventsindemand.com%2fwp-content%2fuploads%2f2013%2f03%2fdecor-11.jpg&ehk=E8T2NgEQpbU6M08rCYSyjCgU8F0LGnzSbAJ7JPCzEp4%3d&risl=&pid=ImgRaw&r=0" alt="Event venue decoration" class="block aspect-[16/9] w-full rounded-xl object-cover ring-1 ring-pink-300/30">
+        </div>
+    </div>
+
+</section>
+
+<section id="gallery" class="bg-[#050b1d] px-4 py-12 sm:px-6 lg:px-10">
+   <div class="mb-8 flex items-center gap-4">
+      <span class="h-1 flex-1 rounded-full bg-gradient-to-r from-transparent to-pink-500/70"></span>
+      <h2 class="whitespace-nowrap text-center text-2xl font-bold text-white sm:text-3xl">Events Gallery</h2>
+      <span class="h-1 flex-1 rounded-full bg-gradient-to-l from-transparent to-pink-500/70"></span>
+    </div>
+  <div class="mx-auto max-w-7xl px-6 py-12 lg:px-16">
+    <div class="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:flex lg:gap-3">
+      <a href="#" class="group relative aspect-[4/5] overflow-hidden rounded-xl border border-slate-600 bg-slate-800 lg:min-w-0 lg:flex-1">
+        <img src="https://images.pexels.com/photos/1729797/pexels-photo-1729797.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Birthday party decoration" class="h-full w-full object-cover transition duration-500 group-hover:scale-110">
+        <span class="absolute inset-x-0 bottom-0 bg-slate-950/80 px-2 py-3 text-center text-xs font-semibold text-white sm:text-sm">Birthday Parties</span>
+      </a>
+      <a href="#" class="group relative aspect-[4/5] overflow-hidden rounded-xl border border-slate-600 bg-slate-800 lg:min-w-0 lg:flex-1">
+        <img src="https://images.pexels.com/photos/1264210/pexels-photo-1264210.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Professional photography camera" class="h-full w-full object-cover transition duration-500 group-hover:scale-110">
+        <span class="absolute inset-x-0 bottom-0 bg-slate-950/80 px-2 py-3 text-center text-xs font-semibold text-white sm:text-sm">Photography Sessions</span>
+      </a>
+      <a href="#" class="group relative aspect-[4/5] overflow-hidden rounded-xl border border-slate-600 bg-slate-800 lg:min-w-0 lg:flex-1">
+        <img src="https://images.pexels.com/photos/1444442/pexels-photo-1444442.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Wedding ceremony under a decorated arch" class="h-full w-full object-cover transition duration-500 group-hover:scale-110">
+        <span class="absolute inset-x-0 bottom-0 bg-slate-950/80 px-2 py-3 text-center text-xs font-semibold text-white sm:text-sm">Weddings</span>
+      </a>
+      <a href="#" class="group relative aspect-[4/5] overflow-hidden rounded-xl border border-slate-600 bg-slate-800 lg:min-w-0 lg:flex-1">
+        <img src="https://images.pexels.com/photos/2774556/pexels-photo-2774556.jpeg?auto=compress&cs=tinysrgb&w=500" alt="Audience at a corporate event" class="h-full w-full object-cover transition duration-500 group-hover:scale-110">
+        <span class="absolute inset-x-0 bottom-0 bg-slate-950/80 px-2 py-3 text-center text-xs font-semibold text-white sm:text-sm">Corporate Events</span>
+      </a>
+      <a href="#" class="group relative aspect-[4/5] overflow-hidden rounded-xl border border-slate-600 bg-slate-800 lg:min-w-0 lg:flex-1">
+        <img src="https://images.pexels.com/photos/1181406/pexels-photo-1181406.jpeg?auto=compress&cs=tinysrgb&w=500" alt="People attending a workshop" class="h-full w-full object-cover transition duration-500 group-hover:scale-110">
+        <span class="absolute inset-x-0 bottom-0 bg-slate-950/80 px-2 py-3 text-center text-xs font-semibold text-white sm:text-sm">Workshops &amp; Seminars</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="upcoming-events" class="bg-[#050b1d] px-4 py-12 sm:px-6 lg:px-10">
+  <div class="mx-auto max-w-7xl">
+    <div class="mb-8 flex items-center gap-4">
+      <span class="h-1 flex-1 rounded-full bg-gradient-to-r from-transparent to-pink-500/70"></span>
+      <h2 class="whitespace-nowrap text-center text-2xl font-bold text-white sm:text-3xl">Upcoming Events</h2>
+      <span class="h-1 flex-1 rounded-full bg-gradient-to-l from-transparent to-pink-500/70"></span>
+    </div>
+
+    <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+      <article class="overflow-hidden rounded-xl border border-pink-400/20 bg-gradient-to-b from-[#211d3d] to-[#171631] shadow-lg shadow-black/20 transition duration-300 hover:-translate-y-1 hover:border-pink-400/50">
+        <img src="https://images.pexels.com/photos/1444442/pexels-photo-1444442.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Wedding ceremony with floral decorations" class="h-32 w-full object-cover sm:h-36">
+        <div class="p-4">
+          <h3 class="text-base font-bold text-white">Wedding Event</h3>
+          <div class="mt-4 space-y-3 text-xs text-slate-300">
+            <p class="flex items-center gap-2"><span class="text-pink-400">&#128197;</span>25 May 2026</p>
+            <p class="flex items-center gap-2"><span class="text-pink-400">&#128205;</span>Grand Palace, Kochi</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-xl border border-pink-400/20 bg-gradient-to-b from-[#211d3d] to-[#171631] shadow-lg shadow-black/20 transition duration-300 hover:-translate-y-1 hover:border-pink-400/50">
+        <img src="https://images.pexels.com/photos/1729797/pexels-photo-1729797.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Birthday celebration with a decorated cake" class="h-32 w-full object-cover sm:h-36">
+        <div class="p-4">
+          <h3 class="text-base font-bold text-white">Birthday Celebration</h3>
+          <div class="mt-4 space-y-3 text-xs text-slate-300">
+            <p class="flex items-center gap-2"><span class="text-pink-400">&#128197;</span>12 June 2026</p>
+            <p class="flex items-center gap-2"><span class="text-pink-400">&#128205;</span>Dreamland Resort, Thiruvananthapuram</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-xl border border-pink-400/20 bg-gradient-to-b from-[#211d3d] to-[#171631] shadow-lg shadow-black/20 transition duration-300 hover:-translate-y-1 hover:border-pink-400/50">
+        <img src="https://images.pexels.com/photos/1264210/pexels-photo-1264210.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Photographer taking pictures outdoors" class="h-32 w-full object-cover sm:h-36">
+        <div class="p-4">
+          <h3 class="text-base font-bold text-white">Photography Event</h3>
+          <div class="mt-4 space-y-3 text-xs text-slate-300">
+            <p class="flex items-center gap-2"><span class="text-pink-400">&#128197;</span>20 June 2026</p>
+            <p class="flex items-center gap-2"><span class="text-pink-400">&#128205;</span>Calicut Beach, Kozhikode</p>
+          </div>
+        </div>
+      </article>
+
+      <article class="overflow-hidden rounded-xl border border-pink-400/20 bg-gradient-to-b from-[#211d3d] to-[#171631] shadow-lg shadow-black/20 transition duration-300 hover:-translate-y-1 hover:border-pink-400/50">
+        <img src="https://images.pexels.com/photos/2774556/pexels-photo-2774556.jpeg?auto=compress&cs=tinysrgb&w=700" alt="Audience attending a corporate conference" class="h-32 w-full object-cover sm:h-36">
+        <div class="p-4">
+          <h3 class="text-base font-bold text-white">Corporate Meet</h3>
+          <div class="mt-4 space-y-3 text-xs text-slate-300">
+            <p class="flex items-center gap-2"><span class="text-pink-400">&#128197;</span>30 June 2026</p>
+            <p class="flex items-center gap-2"><span class="text-pink-400">&#128205;</span>Le Meridien, Kochi</p>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="our-services" class="bg-[#050b1d] px-4 py-6 sm:px-6 lg:px-10">
+  <div class="mx-auto max-w-7xl">
+    <div class="mb-5 flex items-center gap-3">
+      <span class="h-1 flex-1 rounded-full bg-gradient-to-r from-transparent to-pink-500/70"></span>
+      <h2 class="whitespace-nowrap text-center text-2xl font-bold text-white sm:text-3xl">Our Services</h2>
+      <span class="h-1 flex-1 rounded-full bg-gradient-to-l from-transparent to-pink-500/70"></span>
+    </div>
+
+    <div class="grid grid-cols-2 gap-y-6 gap-x-3 sm:grid-cols-5 sm:gap-4">
+      <a href="#" class="group flex flex-col items-center text-center text-white transition duration-300 hover:-translate-y-1">
+        <i class="fa-solid fa-cake-candles mb-2 text-3xl text-pink-500 transition group-hover:text-pink-300" aria-hidden="true"></i>
+        <span class="max-w-28 text-sm font-semibold leading-5 text-slate-200">Birthday<br>Celebrations</span>
+      </a>
+
+
+      <a href="#" class="group flex flex-col items-center text-center text-white transition duration-300 hover:-translate-y-1">
+        <i class="fa-solid fa-ring mb-2 text-3xl text-pink-500 transition group-hover:text-pink-300" aria-hidden="true"></i>
+        <span class="max-w-28 text-sm font-semibold leading-5 text-slate-200">Wedding<br>Management</span>
+      </a>
+
+      <a href="#" class="group flex flex-col items-center text-center text-white transition duration-300 hover:-translate-y-1">
+        <i class="fa-solid fa-camera mb-2 text-3xl text-pink-500 transition group-hover:text-pink-300" aria-hidden="true"></i>
+        <span class="max-w-28 text-sm font-semibold leading-5 text-slate-200">Photography<br>Services</span>
+      </a>
+
+      <a href="#" class="group flex flex-col items-center text-center text-white transition duration-300 hover:-translate-y-1">
+        <i class="fa-solid fa-building mb-2 text-3xl text-pink-500 transition group-hover:text-pink-300" aria-hidden="true"></i>
+        <span class="max-w-32 text-sm font-semibold leading-5 text-slate-200">Corporate Event<br>Management</span>
+      </a>
+
+      <a href="#" class="group flex flex-col items-center text-center text-white transition duration-300 hover:-translate-y-1">
+        <i class="fa-solid fa-chalkboard-user mb-2 text-3xl text-pink-500 transition group-hover:text-pink-300" aria-hidden="true"></i>
+        <span class="max-w-32 text-sm font-semibold leading-5 text-slate-200">Workshops &amp;<br>Seminars</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="border-t border-pink-500/20 bg-[#030817] px-6 py-10 text-slate-300 lg:px-16">
+  <div class="mx-auto max-w-7xl">
+    <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+      <div class="sm:col-span-2 lg:col-span-1">
+        <a href="#" class="text-2xl font-bold text-white"><span class="text-pink-500">FAB </span>EVENTS</a>
+        <p class="mt-4 max-w-xs text-sm leading-6 text-slate-400">Creating meaningful moments and unforgettable experiences for every celebration.</p>
+        <div class="mt-5 flex gap-3">
+          <a href="#" aria-label="Instagram" class="flex h-9 w-9 items-center justify-center rounded-full border border-pink-500/30 text-pink-400 transition hover:bg-pink-500 hover:text-white"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Facebook" class="flex h-9 w-9 items-center justify-center rounded-full border border-pink-500/30 text-pink-400 transition hover:bg-pink-500 hover:text-white"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Twitter" class="flex h-9 w-9 items-center justify-center rounded-full border border-pink-500/30 text-pink-400 transition hover:bg-pink-500 hover:text-white"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-wider text-white">Quick Links</h2>
+        <nav class="mt-4 flex flex-col gap-3 text-sm">
+          <a href="#" class="transition hover:text-pink-400">Home</a>
+          <a href="#about" class="transition hover:text-pink-400">About Us</a>
+          <a href="#gallery" class="transition hover:text-pink-400">Events Gallery</a>
+          <a href="#upcoming-events" class="transition hover:text-pink-400">Upcoming Events</a>
+        </nav>
+      </div>
+
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-wider text-white">Our Services</h2>
+        <nav class="mt-4 flex flex-col gap-3 text-sm">
+          <a href="#our-services" class="transition hover:text-pink-400">Birthday Celebrations</a>
+          <a href="#our-services" class="transition hover:text-pink-400">Wedding Management</a>
+          <a href="#our-services" class="transition hover:text-pink-400">Photography Services</a>
+          <a href="#our-services" class="transition hover:text-pink-400">Corporate Events</a>
+          <a href="#our-services" class="transition hover:text-pink-400">Workshops &amp; Seminars</a>
+        </nav>
+      </div>
+
+      <div>
+        <h2 class="text-sm font-bold uppercase tracking-wider text-white">Contact Us</h2>
+        <div class="mt-4 space-y-3 text-sm">
+          <p class="flex items-start gap-3"><i class="fa-solid fa-location-dot mt-1 text-pink-500" aria-hidden="true"></i><span>MG Road, Kochi, Kerala</span></p>
+          <p class="flex items-center gap-3"><i class="fa-solid fa-phone text-pink-500" aria-hidden="true"></i><span>+91 98765 43210</span></p>
+          <p class="flex items-center gap-3"><i class="fa-solid fa-envelope text-pink-500" aria-hidden="true"></i><span>hello@fabevents.com</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-col gap-3 border-t border-white/10 pt-5 text-xs text-slate-500 sm:flex-row sm:items-center sm:justify-between">
+      <p>&copy; 2026 FAB EVENTS. All rights reserved.</p>
+      <div class="flex gap-5">
+        <a href="#" class="transition hover:text-pink-400">Privacy Policy</a>
+        <a href="#" class="transition hover:text-pink-400">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  AOS.init();
+</script>
+
+</body>
+</html>

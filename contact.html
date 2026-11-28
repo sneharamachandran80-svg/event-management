@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FAB EVENTS - Contact</title>
+     <link rel="shortcut icon" href="https://thumbs.dreamstime.com/b/event-management-concept-icons-vector-illustration-event-management-concept-159824360.jpg" type="image/x-icon">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+</head>
+
+<body class="relative min-h-screen bg-cover bg-center bg-fixed">
+
+    <nav class="absolute top-0 left-0 right-0 z-20 bg-gray-800/50 backdrop-blur-sm border-b border-white/10">
+        <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+            <div class="relative flex h-16 items-center justify-between">
+                <div class="flex flex-1 items-center justify-start sm:items-stretch">
+                    <a href="index.html" class="absolute top-1/2 left-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-2 rounded-md px-1 py-2 transition hover:bg-white/5">
+                        <h1 class="text-[2rem] font-extrabold tracking-tight text-white"><span class="text-pink-500">FAB </span>Events</h1>
+                    </a>
+                    <div class="hidden sm:ml-auto sm:block">
+                        <div class="flex space-x-4">
+                            <a href="./index.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Home</a>
+                            <a href="./login.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Login</a>
+                            <a href="./Register.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Registration</a>
+                            <a href="./booking.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Booking</a>
+                            <a href="contact.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Contact</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Background -->
+    <div class="min-h-screen bg-cover bg-center bg-fixed
+                flex items-center justify-center px-5 pb-5 pt-28"
+         style="background-image: url('bg-main2\ \(3\).png');">
+
+        <!-- Overlay -->
+        <div class="absolute inset-0 bg-black/40"></div>
+
+        <!-- Main Contact Card -->
+        <div id="contactCard"
+             class="relative w-full max-w-4xl bg-white rounded-3xl
+                    shadow-2xl overflow-hidden">
+
+            <!-- Header -->
+            <div class="flex items-center justify-between
+                        px-10 py-7 border-b">
+
+                <!-- Logo -->
+                <div class="flex items-center gap-2">
+                    
+                    <h2 class="text-xl font-bold text-pink-600">
+                        FAB EVENTS
+                    </h2>
+                </div>
+
+                <h1 class="text-3xl font-bold text-gray-800">
+                    Contact
+                </h1>
+
+                <div class="w-24"></div>
+
+            </div>
+
+
+            <!-- Content -->
+            <div class="grid md:grid-cols-2">
+
+                <!-- LEFT SIDE -->
+                <div id="contactInfo" class="p-10 border-r">
+
+                    <h2 class="text-2xl font-bold text-gray-800">
+                        Get In Touch
+                    </h2>
+
+                    <p class="text-gray-500 mt-2">
+                        We'd love to hear from you!
+                    </p>
+
+
+                    <!-- Address -->
+                    <div class="contact-item flex gap-5 mt-10">
+
+                        <div class="text-pink-500 text-2xl">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-gray-800">
+                                Address
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-500">
+                                MG Road, Kochi, Kerala
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Email -->
+                    <div class="contact-item flex gap-5 mt-10">
+
+                        <div class="text-pink-500 text-2xl">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-gray-800">
+                                Email
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-500">
+                                hello@fabevents.com
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Phone -->
+                    <div class="contact-item flex gap-5 mt-10">
+
+                        <div class="text-pink-500 text-2xl">
+                            <i class="fa-solid fa-phone"></i>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-gray-800">
+                                Phone
+                            </h3>
+
+                            <p class="mt-1 text-sm leading-6 text-slate-500">
+                                +91 98765 43210
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Working Hours -->
+                    <div class="contact-item flex gap-5 mt-10">
+
+                        <div class="text-pink-500 text-2xl">
+                            <i class="fa-regular fa-clock"></i>
+                        </div>
+
+                        <div>
+                            <h3 class="font-bold text-gray-800">
+                                Working Hours
+                            </h3>
+
+                            <p class="text-gray-500 mt-1">
+                                Mon - Sat: 9:00 AM - 7:00 PM<br>
+                                Sunday: Closed
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <!-- Social Media -->
+                    <div class="flex gap-4 mt-10">
+
+                        <a href="#"
+                           class="social w-9 h-9 rounded-full bg-blue-700
+                                  text-white flex items-center justify-center">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+
+                        <a href="#"
+                           class="social w-9 h-9 rounded-full bg-blue-500
+                                  text-white flex items-center justify-center">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+
+                        <a href="#"
+                           class="social w-9 h-9 rounded-full bg-purple-600
+                                  text-white flex items-center justify-center">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+
+                        <a href="#"
+                           class="social w-9 h-9 rounded-full bg-red-600
+                                  text-white flex items-center justify-center">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RIGHT SIDE -->
+                <div id="contactForm" class="p-10">
+
+                    <h2 class="text-2xl font-bold text-gray-800">
+                        Send Us a Message
+                    </h2>
+
+
+                    <form class="mt-8">
+
+                        <!-- Name -->
+                        <div class="form-item">
+                            <label class="block text-sm font-semibold
+                                          text-gray-700 mb-2">
+                                Your Name
+                            </label>
+
+                            <input type="text"
+                                   placeholder="Enter your name"
+                                   class="w-full px-4 py-4 border
+                                          border-gray-200 rounded-lg
+                                          outline-none
+                                          focus:border-pink-500
+                                          focus:ring-2
+                                          focus:ring-pink-100">
+                        </div>
+
+
+                        <!-- Email -->
+                        <div class="form-item mt-6">
+
+                            <label class="block text-sm font-semibold
+                                          text-gray-700 mb-2">
+                                Email
+                            </label>
+
+                            <input type="email"
+                                   placeholder="Enter your email"
+                                   class="w-full px-4 py-4 border
+                                          border-gray-200 rounded-lg
+                                          outline-none
+                                          focus:border-pink-500
+                                          focus:ring-2
+                                          focus:ring-pink-100">
+
+                        </div>
+
+
+                        <!-- Message -->
+                        <div class="form-item mt-6">
+
+                            <label class="block text-sm font-semibold
+                                          text-gray-700 mb-2">
+                                Message
+                            </label>
+
+                            <textarea rows="6"
+                                      placeholder="Write your message here..." class="w-full px-4 py-4 border
+                                             border-gray-200 rounded-lg
+                                             outline-none resize-none
+                                             focus:border-pink-500
+                                             focus:ring-2
+                                             focus:ring-pink-100"></textarea>
+
+                        </div>
+
+
+                        <!-- Button -->
+                        <button id="sendBtn"
+                                type="submit"
+                                class="w-full mt-8 py-4
+                                       bg-pink-500 hover:bg-pink-600
+                                       text-white font-semibold
+                                       rounded-lg shadow-lg
+                                       shadow-pink-200">
+
+                            Send Message
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- GSAP Animation -->
+    <script>
+
+        // Main card scale animation
+        gsap.from("#contactCard", {
+            scale: 0.5,
+            opacity: 0,
+            duration: 1.2,
+            ease: "back.out(1.7)"
+        });
+
+
+        // Left side animation
+        gsap.from("#contactInfo", {
+            scale: 0.8,
+            opacity: 0,
+            duration: 1,
+            delay: 0.4,
+            ease: "power2.out"
+        });
+
+
+        // Right side animation
+        gsap.from("#contactForm", {
+            scale: 0.8,
+            opacity: 0,
+            duration: 1,
+            delay: 0.6,
+            ease: "power2.out"
+        });
+
+
+        // Contact items scale animation
+        gsap.from(".contact-item", {
+            scale: 0.7,
+            opacity: 0,
+            duration: 0.7,
+            stagger: 0.15,
+            delay: 0.8,
+            ease: "back.out(1.5)"
+        });
+
+
+        // Form fields animation
+        gsap.from(".form-item", {
+            scale: 0.8,
+            opacity: 0,
+            duration: 0.6,
+            stagger: 0.15,
+            delay: 0.9,
+            ease: "power2.out"
+        });
+
+
+        // Button scale animation
+        gsap.from("#sendBtn", {
+            scale: 0.7,
+            opacity: 0,
+            duration: 0.7,
+            delay: 1.5,
+            ease: "back.out(2)"
+        });
+
+
+        // Social icons hover scale
+        document.querySelectorAll(".social").forEach(function(icon) {
+
+            icon.addEventListener("mouseenter", function() {
+                gsap.to(icon, {
+                    scale: 1.25,
+                    duration: 0.3,
+                    ease: "power2.out"
+                });
+            });
+
+            icon.addEventListener("mouseleave", function() {
+                gsap.to(icon, {
+                    scale: 1,
+                    duration: 0.3,
+                    ease: "power2.out"
+                });
+            });
+
+        });
+
+
+        // Send button hover scale
+        document.querySelector("#sendBtn").addEventListener("mouseenter", function() {
+
+            gsap.to("#sendBtn", {
+                scale: 1.03,
+                duration: 0.3,
+                ease: "power2.out"
+            });
+
+        });
+
+
+        document.querySelector("#sendBtn").addEventListener("mouseleave", function() {
+
+            gsap.to("#sendBtn", {
+                scale: 1,
+                duration: 0.3,
+                ease: "power2.out"
+            });
+
+        });
+
+    </script>
+
+</body>
+</html>

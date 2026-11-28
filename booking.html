@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAB EVENTS - Booking</title>
+     <link rel="shortcut icon" href="https://thumbs.dreamstime.com/b/event-management-concept-icons-vector-illustration-event-management-concept-159824360.jpg" type="image/x-icon">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/4.0.1/flowbite.js" integrity="sha512-IybneO5EPPXFeuaed1l4ZH1p9vaB+9pmmGKiZePWTUZOZMJaDGCkpy0cnmokdpWnaYZhRvk49tQWIS3Ij2A7xA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-cover bg-center bg-fixed pt-20" style="background-image: url(./bg-main2.png);">
+
+<nav class="fixed top-0 left-0 right-0 z-20 bg-gray-800/70 backdrop-blur-sm border-b border-white/10">
+    <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+        <div class="relative flex h-16 items-center justify-between">
+            <div class="flex flex-1 items-center justify-start sm:items-stretch">
+                <a href="index.html" class="absolute top-1/2 left-1/2 flex -translate-x-1/2 -translate-y-1/2 items-center gap-2 rounded-md px-1 py-2 transition hover:bg-white/5">
+                    <h1 class="text-[2rem] font-extrabold tracking-tight text-white"><span class="text-pink-500">FAB </span>Events</h1>
+                </a>
+                <div class="hidden sm:ml-auto sm:block">
+                    <div class="flex space-x-4">
+                        <a href="./index.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Home</a>
+                        <a href="./login.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Login</a>
+                        <a href="./Register.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Registration</a>
+                        <a href="./booking.html" class="rounded-md bg-gray-950/50 px-3 py-2 text-sm font-medium text-white">Booking</a>
+                        <a href="./contact.html" class="rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-white/5 hover:text-white">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+
+<div class="max-w-6xl mx-auto my-10 bg-white rounded-2xl overflow-hidden shadow-lg booking-box">
+    <div class="grid md:grid-cols-2">
+        <!-- left -->
+        <div class="relative min-h-[600px] bg-cover md:bg-right" style="background-image: url(https://fmiagency.com/wp-content/uploads/2025/03/Awards-Dinner-London.png);">
+            
+        </div>
+     <!-- RIGHT SIDE -->
+        <div class="p-8 md:p-10">
+
+            <div class="flex justify-between items-start">
+
+                <div>
+
+                    <h1 class="text-4xl font-bold text-slate-900">
+                        Book Your
+                        <span class="text-pink-500">Event</span>
+                    </h1>
+
+                    <div class="w-6 h-1 bg-pink-500 mt-3"></div>
+
+                </div>
+                
+
+            </div>
+
+            <form class="mt-8">
+
+    <div class="grid md:grid-cols-2 gap-6">
+<div>
+    <label class="block text-sm font-semibold text-slate-800 mb-2">
+        Full Name
+    </label>
+
+    <input
+        type="text"
+        placeholder="Enter your full name"
+        class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:border-pink-500">
+</div>
+
+<div>
+    <label class="block text-sm font-semibold text-slate-800 mb-2">
+        Email Address
+    </label>
+
+    <input type="email" placeholder="Enter Your Email Address" class="w-full border border-slate-200 rounded-lg py-3 px-4 outline-none focus:border-pink-500">
+</div>
+
+<div>
+    <label class="block text-sm font-semibold text-slate-800 mb-2">
+        Phone Number
+
+    </label>
+
+    <input type="tel" placeholder="Enter Your Phone Number" class="w-full border border-slate-200 rounded-lg py-3 px-4 outline-none focus:outline-pink-500">
+</div>
+
+<div>
+    <label class="block text-sm font-semibold m-1 text-slate-800">
+        Event Type
+    </label>
+
+    <select class="w-full border border-slate-200 px-4 py-3 rounded-lg outline-none focus:border-pink-500 text-slate-500">
+        <option>Select Event Type</option>
+        <option>Wedding</option>
+        <option>Party</option>
+        <option>Birthday</option>
+        <option>Corporate Event</option>
+    </select>
+</div>
+
+<div>
+<label class="block text-sm font-semibold mb-2 text-slate-800">
+    Event Date
+</label>
+
+<input type="date" class="w-full border border-slate-200 rounded-lg py-3 px-3 outline-none focus:outline-pink-500 text-slate-500">
+</div>
+
+<div>
+    <label class="block text-sm font-semibold text-slate-800 mb-2">
+        Number of Guests
+    </label>
+
+    <input
+        type="number"
+        placeholder="Enter number of guests"
+        class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:border-pink-500">
+</div>
+
+<div>
+    <label class="block text-sm font-semibold mb-2 text-slate-800">
+        Event Location
+    </label>
+
+    <input type="text" placeholder="Enter The Location"  class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:border-pink-500">
+</div>
+
+<div>
+    <label class="block text-sm font-semibold mb-2 text-slate-800">
+        Additional Notes
+    </label>
+
+    <textarea placeholder="Any Special Request or Notes" class="w-full border border-slate-200 rounded-lg px-4 py-3 outline-none focus:border-pink-500" rows="3"></textarea>
+</div>
+
+
+
+
+    </div>
+<button type="submit" class="w-full bg-pink-500 py-4 mt-6 hover:bg-pink-600 text-white font-semibold rounded-lg transition">
+    Submit Booking
+</button>
+
+</form>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- price section -->
+ <section class="py-12 px-6">
+    <div class="text-center mb-8">
+        <h1 class="text-4xl font-bold text-slate-800 mt-3">Pricing <span class="text-pink-500">Packages</span></h1>
+        <p class="text-slate-800 mt-3">Choose the perfect package for your special event.
+            Flexible, affordable, and memorable.</p>
+    </div>
+
+    <div class="max-w-6xl mx-auto grid grid-cols-3 gap-6">
+        <div class="bg-white p-8 text-center rounded-2xl shadow-lg h-full flex flex-col price-card">
+            <div class="text-4xl mb-4">
+    🎈
+</div>
+
+<div class="mb-8">
+    <h2 class="text-2xl font-bold text-slate-900">Basic Plan</h2>
+<p class="mt-1">Perfect For Small Events</p>
+</div>
+
+<div class="text-5xl font-bold text-slate-900">
+    ₹19,999
+</div>
+
+<div class="mt-8 text-left space-y-4">
+
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Event Planning</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Bacic Decoration</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Upto 50 Guests</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    1 Event Planner</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Photo Highlights</p>
+
+</div>
+<button class="w-full mt-auto border-2 py-3 rounded-xl border-pink-500 text-pink-500 font-semibold hover:bg-pink-500 hover:text-white">Choose Plan</button>
+        </div>
+
+         <div class=" bg-white p-8 text-center rounded-2xl shadow-lg h-full flex flex-col price-card">
+
+            <div class="text-4xl mb-4">
+    🎯
+</div>
+
+<div class="mb-8">
+    <h2 class="text-2xl font-bold text-slate-900">Standard Plan</h2>
+<p class="mt-1">Best For Medium Events</p>
+</div>
+
+<div class="text-5xl font-bold text-slate-900">
+    ₹39,999
+</div>
+
+<div class="mt-8 text-left space-y-4">
+
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Full Event Planning</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Premimum Decoration</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Upto 100 Guests</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    2 Event Planner</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Photography Coverage</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Event Coordination</p>
+
+</div>
+<button class="w-full mt-8 border-2 py-3 rounded-xl border-pink-500 text-pink-500 font-semibold hover:bg-pink-500 hover:text-white">Choose Plan</button>
+        </div>
+
+         <div class="bg-white p-8 text-center rounded-2xl shadow-lg h-full flex flex-col price-card">
+            <div class="text-4xl mb-4">
+    👑
+</div>
+
+<div class="mb-8">
+    <h2 class="text-2xl font-bold text-slate-900">Premimum Plan</h2>
+<p class="mt-1">For Grand Celebrations</p>
+</div>
+
+<div class="text-5xl font-bold text-slate-900">
+    ₹69,999
+</div>
+
+<div class="mt-8 text-left space-y-4">
+
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    All Inclusive Planning</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Luxury Decoration</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Unlimited Guests</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    3+ Event Planner</p>
+    <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Full Photography & Videography</p>
+      <p class="flex items-center gap-3">
+    <span class="text-pink-500">✓</span>
+    Dedicated Support</p>
+
+</div>
+<button class="w-full mt-auto border-2 py-3 rounded-xl border-pink-500 text-pink-500 font-semibold hover:bg-pink-500 hover:text-white">Choose Plan</button>
+        </div>
+
+    </div>
+ </section>
+
+ <!-- FAQ -->
+ <section class="py-12 px-6">
+        <div class="text-center mb-8">
+        <h1 class="text-4xl font-bold text-black mt-3">Frequently Asked <span class="text-pink-500">Questions</span></h1>
+        <p class="text-slate-800 mt-3">Find Quick Answers To Common Questions About Our Event Services</p>
+    </div>
+
+    <div class="max-w-6xl mx-auto bg-white rounded-2xl p-8 shadow-lg">
+
+        <div class="space-y-3">
+            <!-- faq1 -->
+             <details class="border border-slate-200 rounded-xl faq-box">
+                <summary class="border border-slate-200 rounded-xl px-6 py-3 flex items-center justify-between font-semibold text-base cursor-pointer">
+            How Do I Book an Event?
+            <span class="text-xl font-bold">+</span>
+
+        </summary>
+
+        <p class="px-6 pb-4 text-slate-600">You can book an event by selecting a package that suits your needs and filling out our booking form. Our team will contact you to confirm the details and discuss your requirements.</p>
+             </details>
+ 
+
+              <!-- faq2 -->
+             <details class="border border-slate-200 rounded-xl faq-box">
+                <summary class="border border-slate-200 rounded-xl px-6 py-3 flex items-center justify-between font-semibold text-base cursor-pointer">
+            What Types Of Event Do You Manage?
+            <span class="text-xl font-bold">+</span>
+
+        </summary>
+
+        <p class="px-6 pb-4 text-slate-600">We manage different types of events including weddings, birthdays, corporate events, parties, and special celebrations. Our packages can be adjusted based on the size and style of your event.</p>
+             </details>
+
+              <!-- faq3 -->
+             <details class="border border-slate-200 rounded-xl faq-box">
+                <summary class="border border-slate-200 rounded-xl px-6 py-3 flex items-center justify-between font-semibold text-base cursor-pointer">
+            Can I Customize My Event Package?
+            <span class="text-xl font-bold">+</span>
+
+        </summary>
+
+        <p class="px-6 pb-4 text-slate-600">Yes, our packages can be customized according to your requirements and budget. You can add or remove services such as decoration, photography, and event planning.</p>
+             </details>
+
+               <!-- faq4 -->
+             <details class="border border-slate-200 rounded-xl faq-box">
+                <summary class="border border-slate-200 rounded-xl px-6 py-3 flex items-center justify-between font-semibold text-base cursor-pointer">
+            Do You Provide Photography Service?
+            <span class="text-xl font-bold">+</span>
+
+        </summary>
+
+        <p class="px-6 pb-4 text-slate-600">Yes, we provide professional photography and videography services for selected packages. Our team captures important moments so you can remember your special day.</p>
+             </details>
+
+              <!-- faq5 -->
+             <details class="border border-slate-200 rounded-xl faq-box">
+                <summary class="border border-slate-200 rounded-xl px-6 py-3 flex items-center justify-between font-semibold text-base cursor-pointer">
+            What Is Your Cancellation Policy?
+            <span class="text-xl font-bold">+</span>
+
+        </summary>
+
+        <p class="px-6 pb-4 text-slate-600">ur cancellation policy depends on the package and how early the cancellation is made. Please contact our team for the exact cancellation terms before confirming your booking.</p>
+             </details>
+
+        
+</div>
+
+       
+
+    </div>
+
+ </section>
+
+ <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+ <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+ <script>
+
+    gsap.registerPlugin(ScrollTrigger);
+
+</script>
+ <script>
+gsap.from(".booking-box", {
+    opacity: 0,
+    y: 30,
+    duration: 1,
+    ease: "power2.out",
+
+    scrollTrigger: {
+        trigger: ".booking-box",
+        start: "top 80%",
+        toggleActions: "play none none none"
+    }
+});
+
+gsap.from(".price-card", {
+    opacity: 0,
+    y: 60,
+    duration: 0.8,
+    stagger: 0.2,
+    ease: "power2.out",
+
+    scrollTrigger: {
+        trigger: ".price-card",
+        start: "top 80%",
+        toggleActions: "play none none none"
+    }
+});
+
+gsap.from(".faq-box", {
+    opacity: 0,
+    x: -50,
+    duration: 0.7,
+    stagger: 0.15,
+    ease: "power2.out",
+
+    scrollTrigger: {
+        trigger: ".faq-box",
+        start: "top 85%",
+        toggleActions: "play none none none"
+    }
+});
+ </script>
+</body>
+</html>
